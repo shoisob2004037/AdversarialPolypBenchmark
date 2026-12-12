@@ -40,7 +40,7 @@ pip install torch torchvision numpy pandas opencv-python matplotlib openpyxl tim
 
 ---
 
-## 4. Adapting Paths (From TACC to Local / Custom Cluster)
+## 4. Adapting Paths
 
 The notebooks were originally configured for the **TACC** (`Texas Advanced Computing Center`) scratch filesystem (`/scratch/12061/mshaisob/`). To reproduce the experiments on your local machine or cluster, update these paths in both notebooks:
 
